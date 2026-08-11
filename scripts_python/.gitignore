@@ -1,0 +1,9 @@
+# Python virtual environments & cache
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Local Data files (Prevents massive CSVs from breaking GitHub's 100MB file limit)
+*.csv
+*.xlsx
+!deliverables/Olist_Business_Intelligence_Report.xlsx
